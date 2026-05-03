@@ -1,0 +1,2 @@
+Place models here.
+I.e. yolo11m-seg.onnx

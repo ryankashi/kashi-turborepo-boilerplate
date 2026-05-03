@@ -1,0 +1,32 @@
+{
+	"name": "server-app",
+	"version": "0.1.0",
+	"private": true,
+	"scripts": {
+		"dev": "next dev --turbopack",
+		"build": "next build --turbopack",
+		"start": "next start",
+		"lint": "next lint --max-warnings 0",
+		"check-types": "tsc --noEmit"
+	},
+	"dependencies": {
+		"@heroui/react": "^3.0.3",
+		"@repo/ui": "*",
+		"@tanstack/react-query": "^5.90.5",
+		"electron": "41.5.0",
+		"framer-motion": "^12.23.22",
+		"next": "^16.2.4",
+		"react": "^19.2.0",
+		"react-dom": "^19.2.0"
+	},
+	"devDependencies": {
+		"@repo/eslint-config": "*",
+		"@tailwindcss/postcss": "^4",
+		"@types/node": "^25.6.0",
+		"@types/react": "^19.2.0",
+		"@types/react-dom": "^19.2.0",
+		"babel-plugin-react-compiler": "^1.0.0",
+		"tailwindcss": "^4",
+		"typescript": "^6.0.3"
+	}
+}

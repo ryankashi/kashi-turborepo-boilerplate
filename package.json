@@ -1,0 +1,27 @@
+{
+	"name": "my-turborepo-monorepo",
+	"private": true,
+	"scripts": {
+		"build": "turbo run build",
+		"dev": "turbo run dev",
+		"lint": "turbo run lint",
+		"format": "prettier --write \"**/*.{ts,tsx,md}\"",
+		"check-types": "turbo run check-types"
+	},
+	"devDependencies": {
+		"prettier": "^3.8.3",
+		"turbo": "^2.5.8",
+		"typescript": "6.0.3"
+	},
+	"engines": {
+		"node": ">=22"
+	},
+	"packageManager": "npm@10.9.2",
+	"workspaces": [
+		"apps/*",
+		"packages/*"
+	],
+	"dependencies": {
+		"axios": "^1.12.2"
+	}
+}

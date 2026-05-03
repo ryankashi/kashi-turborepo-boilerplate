@@ -1,0 +1,15 @@
+{
+	"extends": "@repo/typescript-config/react-library.json",
+	"compilerOptions": {
+		"outDir": "dist",
+		"skipLibCheck": true,
+		"rootDir": "./src",
+		"paths": {
+			"@repo/ui/*": ["./src/*"],
+			"@images/*": ["../../images/*"],
+			"react": ["./node_modules/@types/react"]
+		}
+	},
+	"include": ["src", "global.d.ts", "electron.d.ts"],
+	"exclude": ["dist", "build", "node_modules"]
+}

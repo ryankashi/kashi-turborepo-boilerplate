@@ -1,0 +1,21 @@
+{
+	"compilerOptions": {
+		"target": "ESNext",
+		"jsx": "react-jsx",
+		"module": "esnext",
+		"allowJs": true,
+		"skipLibCheck": true,
+		"esModuleInterop": true,
+		"noImplicitAny": true,
+		"sourceMap": true,
+		"outDir": "dist",
+		"moduleResolution": "bundler",
+		"resolveJsonModule": true,
+		"paths": {
+			"@/*": ["./src/renderer/*", "./src/main/*"],
+			"*": ["./node_modules/*"]
+		}
+	},
+	"include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts",],
+	"exclude": ["node_modules"]
+}
